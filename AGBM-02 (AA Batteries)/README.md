@@ -50,6 +50,8 @@ In short, when using eneloop pro NiMH batteries, you can expect anywhere from 5 
 
 In this shopping cart, I provided *some* extra parts just in case you lose/damage one of the lesser expensive parts. Also, please note that the RAM listed is *only* if your donor console's RAM is suspected to be damaged in some way.
 
+### Note: this cart does *not* include the tactile switches. If you want SP-style buttons, be sure to add them to your cart (see link below for SW4, SW5, and SW6)
+
 | Reference | Value/Part Number   | Package       | Description                       | Salvagable from GBA? | Source                                                                           |
 | --------- | ------------------- | ------------- | --------------------------------- | -------------------- | -------------------------------------------------------------------------------- |
 | BT1       |                     |               | AA Battery Terminals              | Yes                  | [https://tinyurl.com/yrnsncnj](https://tinyurl.com/yrnsncnj)                     |
