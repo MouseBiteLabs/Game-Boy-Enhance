@@ -40,6 +40,8 @@ In short, when using eneloop pro NiMH batteries, you can expect anywhere from 5 
 
 **[Here's a pre-made Digikey shopping cart.](https://www.digikey.com/short/m02hd371)** Be prepared to have to purchase some parts from other distributors, like Mouser. I tried to pick parts that were plentiful but that was not possible in all situations.
 
+### Note: this cart does *not* include the tactile switches. If you want SP-style buttons, be sure to add them to your cart (see link below for SW4, SW5, and SW6)
+
 | Reference | Value/Part Number   | Package       | Description                       | Salvagable from GBA? | Source                                                                           |
 | --------- | ------------------- | ------------- | --------------------------------- | -------------------- | -------------------------------------------------------------------------------- |
 | BT1       |                     |               | AA Battery Terminals              | Yes                  | [https://tinyurl.com/yrnsncnj](https://tinyurl.com/yrnsncnj)                     |
