@@ -64,6 +64,8 @@ In short, when using the linked Jauch lithium-ion battery, you can expect anywhe
 
 **[Here's a pre-made Digikey shopping cart.](https://www.digikey.com/short/wj532wvh)** Be prepared to have to purchase some parts from other distributors, like Mouser. I tried to pick parts that were plentiful but that was not possible in all situations.
 
+### Note: this cart does *not* include the tactile switches. If you want SP-style buttons, be sure to add them to your cart (see link below for SW4, SW5, and SW6)
+
 | Reference | Value/Part Number   | Package       | Description                       | Salvagable from GBA? | Source                                                                           |
 | --------- | ------------------- | ------------- | --------------------------------- | -------------------- | -------------------------------------------------------------------------------- |
 | C1        | 22u                 | 0805          | Capacitor (MLCC)                  |                      | https://www.digikey.com/short/z1rp0q17                                           |
