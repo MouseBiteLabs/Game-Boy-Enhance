@@ -258,15 +258,18 @@ Usually people order speakers from Game Boy aftermarket parts sellers, [like thi
 
 ## Difference in Gerbers
 
-You might have noticed there are two zipped folders for this project - one labeled "PCBWay" and the other not. The reason for this is because of PCBWay's capability requirements for solder mask connections. They require that all solder mask bridges must be at least 0.19mm in width (or 0.22mm for specific colors). For JLCPCB, this requirement is 0.1mm (or 0.13mm for specific colors). There are two QFN components in this project that have solder mask bridges between the pads set for 0.13mm in width - thus JLCPCB can manufacture them without issue. PCBWay, however, requires a wider bridge which cannot be achieved on the QFN footprint, so to make it meet the requirements, an area of mask has been routed out for the PCBWay files. The difference can be seen here:
-
-<img width="1299" height="686" alt="image" src="https://github.com/user-attachments/assets/c3cf3c22-24cf-474c-b0c5-57c001f16fc7" />
+You might have noticed there are two zipped folders for this project - one labeled "PCBWay" and the other not. The reason for this is because of PCBWay's capability requirements for solder mask connections. They require that all solder mask bridges must be at least 0.19mm in width (or 0.22mm for specific colors). For JLCPCB, this requirement is 0.1mm (or 0.13mm for specific colors). There are two QFN components in this project that have solder mask bridges between the pads set for 0.13mm in width - thus JLCPCB can manufacture them without issue. PCBWay, however, requires a wider bridge which cannot be achieved on the standard QFN footprint, so to make it meet the requirements, the solder mask removal area around each pad in the "PCBWay" files is much smaller *as requested by PCBWay's engineering support*.
 
 It should not make a huge difference which you select, though I suspect the non-PCBWay version might be slightly easier to solder with a hot plate or hot air, but this is not a guarantee. Therefore, I recommend to only use the PCBWay Gerber files if you are ordering from PCBWay, or a fab house that cannot achieve 0.13mm solder mask bridge width or smaller. Here is an example of the solder mask width requirements from JLCPCB's capability page.
 
 <img width="1079" height="595" alt="image" src="https://github.com/user-attachments/assets/f6c72fd0-10f9-4b82-9170-5c3c13d8652c" />
 
 ## Revision History
+
+### Late November '26
+
+- PCBWay version is changed from NSMD to SMD pad style for the QFN components
+- Added silkscreen to denote human-made PCB designs
 
 ### Late Aug '26
 
